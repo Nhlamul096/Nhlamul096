@@ -31,4 +31,4 @@ I have a background in Computational and Applied Mathematics, and I work across 
 ---
 
 ## 📫 Connect
-- LinkedIn: https://www.linkedin.com/in/your-link
+- LinkedIn: https://www.linkedin.com/in/nhlamulo-mashele-4bb736191
